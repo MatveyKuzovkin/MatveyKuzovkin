@@ -1,1 +1,15 @@
-# Calmoon
+# Hi, I'm Matvey 👋
+
+I'm learning to code and building my first projects.
+
+## 📚 Currently learning
+- 🐍 Python
+- 🗄️ SQL
+
+## 🎯 My goals
+- Get better at Python and SQL
+- Build my own projects
+- Learn Git and GitHub
+
+## 🚧 Projects
+Coming soon!
