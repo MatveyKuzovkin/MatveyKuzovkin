@@ -1,4 +1,4 @@
-# Hi, I'm Matvey 👋🌙
+# Hi, I'm Matvey 🌙
 
 Beginner developer learning **Python** and **SQL**.
 
