@@ -12,4 +12,5 @@ I'm learning to code and building my first projects.
 - Learn Git and GitHub
 
 ## 🚧 Projects
-Coming soon!
+- [My portfolio](https://github.com/Calmoon-sys/portfolio)
+- [My website](https://calmoon-sys.github.io)
