@@ -1,4 +1,4 @@
-# Hi, I'm Matvey 👋
+# Hi, I'm Matvey Kuzovkin 👋
 
 Beginner developer learning **Python** and **SQL**.
 
@@ -10,9 +10,9 @@ Beginner developer learning **Python** and **SQL**.
 
 | Project | Description |
 |---|---|
-| [Swim Project 🏊](https://github.com/Calmoon-sys/my-swim-project) | Competition results: Python, SQLite, Excel reports |
-| [Guess the Number](https://github.com/Calmoon-sys/portfolio/tree/main/01-guess-number) | A small Python game |
-| [Book Library](https://github.com/Calmoon-sys/portfolio/tree/main/02-book-library) | My first SQL practice |
+| [Swim Project 🏊](https://github.com/MatveyKuzovkin/my-swim-project) | Competition results: Python, SQLite, Excel reports |
+| [Guess the Number](https://github.com/MatveyKuzovkin/portfolio/tree/main/01-guess-number) | A small Python game |
+| [Book Library](https://github.com/MatveyKuzovkin/portfolio/tree/main/02-book-library) | My first SQL practice |
 
 ## 📚 Currently learning
 - Python: functions, lists, files
@@ -24,5 +24,5 @@ Beginner developer learning **Python** and **SQL**.
 - Make my own game
 
 ## 🔗 Links
-- [My website ❄️](https://calmoon-sys.github.io)
-- [My portfolio](https://github.com/Calmoon-sys/portfolio)
+- [My website ❄️](https://matveykuzovkin.github.io)
+- [My portfolio](https://github.com/MatveyKuzovkin/portfolio)
